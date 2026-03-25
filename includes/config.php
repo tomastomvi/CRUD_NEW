@@ -1,7 +1,7 @@
 <?php
 // includes/config.php
 $host = 'localhost';
-$dbname = 'empresa'; // ou o nome do seu banco
+$dbname = 'servicehub'; // ALTERADO: de 'empresa' para 'servicehub'
 $username = 'root';
 $password = '';
 
